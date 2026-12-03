@@ -1,2 +1,3 @@
-resource_group_name = "student-devops-rg"
-location            = "westus2"
+resource_group_name = "icu-bed-tf-rg"
+location            = "centralindia"
+acr_name            = "icubedacr8ab5e9"

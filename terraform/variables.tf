@@ -1,17 +1,17 @@
 variable "location" {
   description = "Azure region"
   type        = string
-  default     = "westus2"
+  default     = "centralindia"
 }
 
 variable "resource_group_name" {
   description = "Resource Group Name"
   type        = string
-  default     = "student-devops-rg"
+  default     = "icu-bed-tf-rg"
 }
 
 variable "acr_name" {
   description = "Azure Container Registry Name"
   type        = string
-  default     = "myacrdevops12345"
+  default     = "icubedacr8ab5e9"
 }
